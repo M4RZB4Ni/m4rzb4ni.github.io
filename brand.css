@@ -1,0 +1,61 @@
+/* Shared palette: dark navy for hierarchy, never brass for small text. */
+:root,:root:has(.study){
+  --brand-navy:#142740;
+  --brand-midnight:#0b192c;
+  --brand-steel:#334e6b;
+  --brand-fog:#dce6ef;
+  --brand-brass:#ac8e61;
+  --blue:var(--brand-steel);
+  --deep:var(--brand-midnight);
+}
+.logo,.study .logo{color:var(--brand-navy);border-color:var(--brand-navy)}
+.identity h1,.study .identity h1{color:var(--brand-navy)}
+.action,.study .action{background:var(--brand-navy);color:#fff;border:1px solid var(--brand-navy)}
+.action:hover,.study .action:hover{background:var(--brand-steel);border-color:var(--brand-steel)}
+.feature,.study .feature{color:#fffaf1;background:linear-gradient(125deg,#253e59,var(--brand-navy) 70%,#101f34);border-color:#52647a}
+.feature .eyebrow,.feature-copy>p:not(.eyebrow),.study .feature .eyebrow,.study .feature-copy>p:not(.eyebrow){color:#e4edf5}
+.measurement,.study .measurement{background:var(--brand-midnight);color:#fffaf1;border:1px solid #66809c}
+.measurement :is(.metric-label,.phase-badge,.unit,.control p),.study .measurement :is(.metric-label,.phase-badge,.unit,.control p){color:#d9e5f0}
+.phase-badge,.study .phase-badge{border-color:#7189a0}
+.track,.active-track,.study .track,.study .active-track{background:#3b536e}
+.active-fill,.bar,.study .active-fill,.study .bar{background:#b8ccd9}
+.chart[data-active=before] .before .bar,.chart[data-active=after] .after .bar,.study .chart[data-active=before] .before .bar,.study .chart[data-active=after] .after .bar{background:#f2f7fb}
+.toggles button,.study .toggles button{border-color:#8eabc2;color:#f2f7fb}
+.toggles [aria-pressed=true],.study .toggles [aria-pressed=true]{background:#f2f7fb;color:var(--brand-midnight);border-color:#f2f7fb}
+.foot,.study .foot{background:var(--brand-midnight);color:#f5f6f7}
+.foot :is(.eyebrow,.inline,.elsewhere strong),.study .foot :is(.eyebrow,.inline,.elsewhere strong){color:#c8dae9}
+.foot :is(.elsewhere span,.elsewhere h3,.foot-line),.study .foot :is(.elsewhere span,.elsewhere h3,.foot-line){color:#e3eaf0}
+.foot :is(.elsewhere a,.foot-line),.study .foot :is(.elsewhere a,.foot-line){border-color:#62768b}
+.foot .elsewhere a:is(:hover,:focus-visible),.study .foot .elsewhere a:is(:hover,:focus-visible){background:#223954;border-color:#a8c0d5}
+
+/* Editorial: navy and cool, quiet steel tones. */
+body:not(.study){--ink:#1b2636;--paper:#f7f8f9;--surface:#fdfefe;--line:#c8d2dc;--border:#c8d2dc;--muted:#4a5868;}
+body:not(.study) .hero-art{background:#12263f;border-color:#59728b;box-shadow:0 14px 36px -23px #142740}
+body:not(.study) .about{color:#425367}
+body:not(.study) .palmer-art{background:linear-gradient(135deg,#172c46,#38536e)}
+body:not(.study) .panel-figure{background:#39546f;border-color:#96b0c7;box-shadow:8px 8px #162a44}
+body:not(.study) .phone-figure{background:#142740;border-color:#9bb2c6;box-shadow:5px 8px #243a51}
+body:not(.study) .panel-figure i,body:not(.study) .phone-figure span{background:#a7c2d8}
+body:not(.study) .phone-figure strong{color:#dce9f6}
+body:not(.study) .hardware-art{background:#e3eaf0}
+body:not(.study) .hardware-art .art-caption{color:#43556a}
+body:not(.study) .repo-board{background:#11233a}
+body:not(.study) .repo-card{background:#1d3550;border-color:#627b94}
+body:not(.study) .repo-card:is(:hover,:focus-within){background:#28435e;border-color:#aec1d2}
+body:not(.study) .repo-art{background-color:#e3ebf2;background-image:linear-gradient(#cfdae5 1px,transparent 1px),linear-gradient(90deg,#cfdae5 1px,transparent 1px)}
+body:not(.study) :is(.repo-intro,.repo-heading .eyebrow,.repo-body p:not(.eyebrow),.repo-body .eyebrow,.repo-body .inline){color:#dae6f2}
+body:not(.study) :is(.capabilities,.question-note){background:#e8eef3}
+body:not(.study) :is(.career-grid .current,.story:first-child,.scope-row span,.skill-icon){background:#e7eef5}
+body:not(.study) :is(.career-grid .eyebrow span,.story:hover,.story:focus-visible){background:#d9e6f1}
+body:not(.study) :is(.skill,.scope-row span,.tool-strip span,.skill-icon){border-color:#c9d6e3}
+body:not(.study) :is(.skill-icon,.scope-row,.tool-strip span){color:#334e6b}
+
+/* Tailored Study: ivory, walnut, and fine brass alongside the same navy. */
+.study .dash,.study .section-top::after{background:var(--brand-brass)}
+.study .mast,.study .work-heading{border-color:#bda789}
+.study .feature{border-color:#9c835f}
+.study .measurement{border-color:#957e5d}
+.study .measurement .chart[data-active=after] .after .bar,.study .measurement .chart[data-active=before] .before .bar,.study .active-fill{background:#ead5b4}
+.study .action{box-shadow:inset 0 -2px #967b58}
+.study .eyebrow{color:#5b4934}
+.study .phase-badge{border-color:#aa9478}

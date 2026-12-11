@@ -1,0 +1,10 @@
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://m4rzb4ni.github.io/sitemap.xml
