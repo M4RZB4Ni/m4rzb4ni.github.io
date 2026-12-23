@@ -153,6 +153,12 @@
 .editorial-v9 .repo-intro{border-inline-start-color:#9cb5cc}
 @media(min-width:761px){
  .editorial-v9 .work-heading,.editorial-v9 .repo-heading{align-items:center}
+ /* Anchor section notes to the right edge of their two-column heading. */
+ .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){
+  justify-self:end;text-align:end;padding-inline-start:0;padding-inline-end:.85rem;
+  border-inline-start:0;border-inline-end:2px solid #55718c;
+ }
+ .editorial-v9 .repo-intro{border-inline-end-color:#9cb5cc}
 }
 @media(max-width:760px){
  .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){padding-inline-start:.7rem}
