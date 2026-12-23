@@ -152,6 +152,8 @@
 @media(min-width:761px){
  .editorial-v9 .work-heading,.editorial-v9 .repo-heading{align-items:center}
  .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){justify-self:end}
+ /* The shorter Writing note can fit on one line across the desktop column. */
+ .editorial-v9 #writing .section-top > p{max-inline-size:100%}
 }
 
 /* Use a straight right edge only where the prose column is comfortably wide. */
