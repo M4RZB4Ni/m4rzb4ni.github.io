@@ -144,27 +144,14 @@
 .editorial-v9 .yuv-scene-visual{display:block;width:100%;height:100%;max-width:none}
 @media(min-width:1000px){.editorial-v9 .product-media{height:clamp(16.25rem,21vw,18rem)}}
 
-/* Give heading notes their own treatment without competing with the title. */
+/* Anchor heading notes on the right, with normal left-aligned prose. */
 .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){
- margin:0;max-inline-size:42ch;padding-inline-start:.85rem;
- border-inline-start:2px solid #55718c;
+ margin:0;max-inline-size:42ch;padding:0;border:0;
  font-size:.9375rem;line-height:1.5;text-align:start;text-wrap:pretty;
 }
-.editorial-v9 .repo-intro{border-inline-start-color:#9cb5cc}
 @media(min-width:761px){
  .editorial-v9 .work-heading,.editorial-v9 .repo-heading{align-items:center}
- /* Anchor section notes to the right edge of their two-column heading. */
- .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){
-  justify-self:end;text-align:end;padding-inline:0;border-inline:0;
- }
- .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro)::after{
-  content:"";display:block;width:2.5rem;height:2px;margin-block-start:.4rem;
-  margin-inline-start:auto;background:#55718c;
- }
- .editorial-v9 .repo-intro::after{background:#9cb5cc}
-}
-@media(max-width:760px){
- .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){padding-inline-start:.7rem}
+ .editorial-v9 :is(.work-heading > p,.section-top > p,.repo-intro){justify-self:end}
 }
 
 /* Use a straight right edge only where the prose column is comfortably wide. */
